@@ -1,3 +1,11 @@
+/* Noto Serif Bold (bộ chữ Latin + tiếng Việt, cùng file trong app), tự lưu để không gọi Google Fonts.
+   Georgia trên iPhone không có dấu tiếng Việt chồng (ề, ổ…) nên dấu bị ghép lệch. */
+@font-face {
+  font-family: "Noto Serif";
+  src: url("NotoSerif-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
 :root {
   --paper: #fbf7ef;
   --bg: #ece0c8;
@@ -33,9 +41,9 @@ main {
 }
 header { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
 header img { width: 56px; height: 56px; border-radius: 13px; }
-header .name { font: 700 26px/1.2 "Noto Serif", Georgia, serif; }
+header .name { font: 700 26px/1.2 "Noto Serif", "Times New Roman", serif; }
 header .tag { color: var(--muted); font-size: 15px; }
-h1 { font: 700 28px/1.3 "Noto Serif", Georgia, serif; margin: 24px 0 4px; }
+h1 { font: 700 28px/1.3 "Noto Serif", "Times New Roman", serif; margin: 24px 0 4px; }
 h2 { font-size: 19px; margin: 28px 0 6px; color: var(--son); }
 a { color: var(--son); }
 .muted { color: var(--muted); font-size: 15px; }
